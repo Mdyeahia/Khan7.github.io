@@ -44,7 +44,9 @@ jobs:
     name: Deploy to IIS
     needs: build
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
     runs-on: self-hosted
+
 
     steps:
       - name: Download website artifact
